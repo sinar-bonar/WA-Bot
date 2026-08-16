@@ -1,0 +1,10 @@
+<service>
+  <id>WA-Bot</id>
+  <name>WA Bot Service</name>
+  <description>Baileys WhatsApp Bot - auto connect 06:00, disconnect 06:10</description>
+  <executable>node</executable>
+  <arguments>D:\GitHub\WA-Bot\server.mjs</arguments>
+  <workingdirectory>D:\GitHub\WA-Bot</workingdirectory>
+  <log mode="roll"></log>
+  <onfailure action="restart" delay="10 sec"></onfailure>
+</service>

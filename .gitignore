@@ -1,0 +1,7 @@
+node_modules/
+session/
+qr-latest.txt
+qr.png
+*.log
+wa-service.exe
+*.log*
